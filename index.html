@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>南大词汇 · 大学英语期末刷题</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%234c1d95'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23fbbf24' font-family='Georgia'>NJ</text></svg>">
+</head>
+<body>
+<div class="bg-aurora" aria-hidden="true"></div>
+<div class="bg-grain" aria-hidden="true"></div>
+
+<header class="topnav" id="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="#" data-nav="home">
+      <span class="brand-seal">NJU</span>
+      <span class="brand-text">南大词汇<small>大学英语期末刷题</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#" data-nav="home" class="active">首页</a>
+      <a href="#" data-nav="exam">模拟考试</a>
+      <a href="#" data-nav="pa">A级专项</a>
+      <a href="#" data-nav="pb">B级专项</a>
+      <a href="#" data-nav="wrong">错题本<span class="nav-badge" id="wrongBadge" hidden>0</span></a>
+      <a href="#" data-nav="hard">生词本<span class="nav-badge nb-hard" id="hardBadge" hidden>0</span></a>
+      <a href="#" data-nav="words">词纲</a>
+    </nav>
+    <div class="nav-right">
+      <button class="sound-btn" id="soundBtn" title="音效开关" aria-label="音效开关">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="snd-on" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="snd-on" d="M18.5 5.5a9 9 0 0 1 0 13"/><path class="snd-off" d="m22 9-6 6"/><path class="snd-off" d="m16 9 6 6"/></svg>
+      </button>
+      <button class="nav-burger" id="navBurger" aria-label="菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<footer class="footer">
+  <p>依据《南京大学大学英语通用词汇表》命制 · A级570词 / B级1217词 · 期末题型：15道A级选词填空 + 12道B级单项选择</p>
+  <p class="footer-sub">学习数据保存在本机浏览器 · 祝期末顺利</p>
+</footer>
+
+<div class="toast-wrap" id="toastWrap"></div>
+<div class="modal-scrim" id="modalScrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <h3 id="modalTitle"></h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/words.js"></script>
+<script src="js/data-passages.js"></script>
+<script src="js/data-b1.js"></script>
+<script src="js/data-b2.js"></script>
+<script src="js/data-b3.js"></script>
+<script src="js/data-b4.js"></script>
+<script src="js/data-e1.js"></script>
+<script src="js/data-e2.js"></script>
+<script src="js/data-e3.js"></script>
+<script src="js/data-e4.js"></script>
+<script src="js/data-e5.js"></script>
+<script src="js/data-e6.js"></script>
+<script src="js/data-e7.js"></script>
+<script src="js/data-e8.js"></script>
+<script src="js/data-e9.js"></script>
+<script src="js/data-e10.js"></script>
+<script src="js/data-e11.js"></script>
+<script src="js/data-e12.js"></script>
+<script src="js/data-e13.js"></script>
+<script src="js/app.js"></script>
+<script src="js/exam.js"></script>
+</body>
+</html>
